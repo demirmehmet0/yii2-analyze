@@ -1,6 +1,6 @@
 <?php
 
-namespace {{vendor}}\{{package}}\components;
+namespace uuric\analyze\components;
 
 use Yii;
 use yii\base\BaseObject;

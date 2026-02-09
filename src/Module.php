@@ -1,37 +1,37 @@
 <?php
 
-namespace {{vendor}}\{{package}};
+namespace uuric\analyze;
 
 use portalium\base\Event;
-use {{vendor}}\{{package}}\components\TriggerActions;
+use uuric\analyze\components\TriggerActions;
 
 class Module extends \portalium\base\Module
 {
-    public static $tablePrefix = '{{package}}_';
+    public static $tablePrefix = 'analyze_';
     
-    public static $name = '{{package}}';
+    public static $name = 'analyze';
 
-    public static $description = '{{package}} Module';
+    public static $description = 'analyze Module';
 
     public $apiRules = [
         [
             'class' => 'yii\rest\UrlRule',
             'controller' => [
-                '{{package}}/default',
+                'analyze/default',
             ]
         ],
     ];
     
     public static function moduleInit()
     {
-        self::registerTranslation('{{package}}','@{{vendor}}/{{package}}/messages',[
-            '{{package}}' => '{{package}}.php',
+        self::registerTranslation('analyze','@uuric/analyze/messages',[
+            'analyze' => 'analyze.php',
         ]);
     }
 
     public static function t($message, array $params = [])
     {
-        return parent::coreT('{{package}}', $message, $params);
+        return parent::coreT('analyze', $message, $params);
     }
 
     /* 

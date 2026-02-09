@@ -1,6 +1,6 @@
 <?php
 
-namespace {{vendor}}\{{package}}\controllers\api;
+namespace uuric\analyze\controllers\api;
 
 use portalium\rest\ActiveController as RestActiveController;
 

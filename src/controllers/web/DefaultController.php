@@ -1,6 +1,6 @@
 <?php
 
-namespace {{vendor}}\{{package}}\controllers\web;
+namespace uuric\analyze\controllers\web;
 
 use portalium\web\Controller as WebController;
 

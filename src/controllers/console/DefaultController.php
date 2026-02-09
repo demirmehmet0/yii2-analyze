@@ -1,6 +1,6 @@
 <?php
 
-namespace {{vendor}}\{{package}}\controllers\console;
+namespace uuric\analyze\controllers\console;
 
 use portalium\console\Controller as ConsoleController;
 
